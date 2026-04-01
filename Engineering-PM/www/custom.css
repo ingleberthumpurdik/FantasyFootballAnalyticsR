@@ -1,0 +1,127 @@
+/* ── Engineering Project Manager — Custom Styles ─────────────────────────── */
+
+/* ── Status badges ─────────────────────────────────────────────────────────── */
+.badge {
+  font-size: 0.75em;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.badge.status-planning     { background-color: #6c757d; }
+.badge.status-in-progress  { background-color: #0d6efd; }
+.badge.status-blocked      { background-color: #dc3545; }
+.badge.status-complete     { background-color: #198754; }
+.badge.status-cancelled    { background-color: #adb5bd; color: #333; }
+
+/* ── Priority pills ─────────────────────────────────────────────────────────── */
+.pill {
+  font-size: 0.72em;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.pill.priority-low      { background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
+.pill.priority-medium   { background: #fff3cd; color: #856404; border: 1px solid #ffe69c; }
+.pill.priority-high     { background: #f8d7da; color: #842029; border: 1px solid #f5c2c7; }
+.pill.priority-critical { background: #dc3545; color: #fff;    border: 1px solid #b02a37; }
+
+/* ── Deadline labels ─────────────────────────────────────────────────────────── */
+.deadline-overdue  { color: #dc3545; font-weight: 700; }
+.deadline-critical { color: #fd7e14; font-weight: 700; }
+.deadline-warning  { color: #c97a00; font-weight: 600; }
+.deadline-ok       { color: #198754; }
+
+/* ── Stat cards (dashboard) ──────────────────────────────────────────────────── */
+.stat-card {
+  border-radius: 8px;
+  padding: 16px 20px;
+  text-align: center;
+  margin-bottom: 12px;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,.12);
+}
+
+.stat-card .stat-number { font-size: 2.4em; font-weight: 700; line-height: 1.1; }
+.stat-card .stat-label  { font-size: 0.85em; opacity: 0.9; margin-top: 2px; }
+
+.stat-total   { background: linear-gradient(135deg, #4a6fa5, #6a8fc0); }
+.stat-active  { background: linear-gradient(135deg, #0d6efd, #4aa3ff); }
+.stat-overdue { background: linear-gradient(135deg, #dc3545, #f06b78); }
+.stat-week    { background: linear-gradient(135deg, #fd7e14, #ffa04d); }
+
+/* ── Project cards ───────────────────────────────────────────────────────────── */
+.project-card {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  transition: border-color .15s, box-shadow .15s;
+  background: #fff;
+}
+
+.project-card:hover {
+  border-color: #0d6efd;
+  box-shadow: 0 2px 8px rgba(13, 110, 253, .15);
+  cursor: pointer;
+}
+
+/* ── Progress bar ────────────────────────────────────────────────────────────── */
+.progress {
+  border-radius: 6px;
+  background-color: #e9ecef;
+}
+
+.progress-bar {
+  font-size: 0.78em;
+  font-weight: 600;
+  transition: width .4s ease;
+  min-width: 2em;
+}
+
+/* ── DT table tweaks ──────────────────────────────────────────────────────────── */
+.dataTable td {
+  vertical-align: middle !important;
+}
+
+/* ── Navbar badge ─────────────────────────────────────────────────────────────── */
+.navbar .badge.bg-danger {
+  font-size: 0.65em;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+/* ── Well panel ───────────────────────────────────────────────────────────────── */
+.well {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+/* ── Alert banner ──────────────────────────────────────────────────────────────── */
+.alert {
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-size: 0.95em;
+}
+
+/* ── General layout helpers ────────────────────────────────────────────────────── */
+.text-end { text-align: right; }
+.me-auto  { margin-right: auto !important; }
+.mt-3     { margin-top: 1rem; }
+.mt-4     { margin-top: 1.5rem; }
+.mt-5     { margin-top: 3rem; }
+.mb-0     { margin-bottom: 0; }
+.mb-2     { margin-bottom: 0.5rem; }
+.d-flex   { display: flex; }
+.align-items-center { align-items: center; }
+
+/* ── Table in template editor ────────────────────────────────────────────────── */
+.table-sm td, .table-sm th { padding: 4px 8px; }
+.table-sm .form-control    { padding: 2px 6px; font-size: 0.9em; height: auto; }
+.table-sm .form-group      { margin-bottom: 0; }
+.btn-xs { padding: 1px 5px; font-size: 0.75em; }
